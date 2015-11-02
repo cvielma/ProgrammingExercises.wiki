@@ -6,4 +6,4 @@ Some questions from the sources I used are written on the top of the exercise as
 
 Some of the code might not be fully functional or be the most efficient way to solve the problem. I've been cleaning the source to keep it as correct, simple and educational as possible, but it is still a work in progress.
 
-Use it at your own risk.
+Use it at your own risk. Enjoy!
